@@ -17,7 +17,7 @@
     "type": "git",
     "url": "git+https://github.com/philomelcc/dsh-ui-design.git"
   },
-  "homepage": "https://github.com/philomelcc/dsh-ui-design",
+  "homepage": "https://ui.philomel.cc",
   "scripts": {
     "site": "node scripts/build-site-data.mjs && node site/serve.mjs",
     "site:build": "node scripts/build-site-data.mjs",
